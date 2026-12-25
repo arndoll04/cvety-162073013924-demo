@@ -1,0 +1,185 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Флорелен – цветы и шары круглые сутки, Люберцы</title>
+<meta name="description" content="Цветы и гелиевые шары в Люберцах, Городок Б, улица 3-е Почтовое Отделение, 74, стр. 1. Круглосуточно, доставка и самовывоз.">
+<meta name="robots" content="noindex, nofollow">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Флорелен: цветы и шары круглые сутки">
+<meta property="og:image" content="assets/pavilon.webp">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='16' fill='%2354193a'/%3E%3Cellipse cx='16' cy='13' rx='7' ry='8.5' fill='%23a5ecc0'/%3E%3Cpath d='M16 21v8' stroke='%23a5ecc0' stroke-width='1.6'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@500;600&family=Mulish:wght@400..800&display=swap">
+<style>
+:root { --v-canvas: #54193a; --v-surface: #f6e3ea; --v-ink: #fdeff3; --v-ink-soft: #e6c1cf; --v-accent: #a5ecc0; --v-accent-ink: #2b0a1c; --v-font-display: "Jost", "Century Gothic", sans-serif; --v-font-text: "Mulish", "Segoe UI", sans-serif; --gut: clamp(18px, 4.4vw, 66px); }
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+body { margin: 0; background: var(--v-canvas); color: var(--v-ink); font: 400 1.08rem/1.6 var(--v-font-text); }
+img { display: block; width: 100%; height: auto; }
+h1, h2, p, figure, blockquote, dl, dd, fieldset { margin: 0; }
+h1, h2 { font-family: var(--v-font-display); font-weight: 600; letter-spacing: -.025em; text-wrap: balance; }
+h1 { font-size: clamp(2.7rem, 5.3vw, 5.4rem); line-height: .98; }
+h2 { font-size: clamp(2.1rem, 4.2vw, 4rem); line-height: 1.04; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--v-accent); outline-offset: 4px; }
+.btn { display: inline-flex; align-items: center; justify-content: center; min-height: 56px; padding: 12px 28px; border-radius: 99px; background: var(--v-accent); color: var(--v-accent-ink); font-weight: 800; text-decoration: none; text-align: center; }
+.btn.ghost { background: transparent; color: inherit; box-shadow: inset 0 0 0 2px currentColor; }
+.acts { display: flex; flex-wrap: wrap; gap: 12px; }
+
+/* первый экран: корзина по центру, к ручке привязаны шары */
+.hero { min-height: 100svh; display: grid; grid-template-columns: minmax(0, 1.12fr) minmax(0, 1.2fr) minmax(0, .92fr); gap: 0 clamp(12px, 2vw, 32px); align-items: end; padding: 0 var(--gut); }
+.left { align-self: stretch; padding: 26px 0 clamp(36px, 6vh, 72px); display: flex; flex-direction: column; justify-content: space-between; gap: 30px; }
+.logo { font: 600 1.7rem/1 var(--v-font-display); text-decoration: none; }
+.left div { display: grid; gap: 20px; } .left p { color: var(--v-ink-soft); max-width: 26em; }
+.stage { align-self: end; margin: 0 -7%; } .stage svg { display: block; width: 100%; max-height: 98svh; overflow: visible; }
+.ball { cursor: pointer; } .ball g { animation: up .7s cubic-bezier(.2, .9, .3, 1.15) both; }
+@keyframes up { from { transform: translateY(190px) scale(.3); } }
+.tie { padding: 26px 0 clamp(36px, 6vh, 72px); display: grid; gap: 22px; }
+.tie fieldset { border: 0; padding: 0; min-width: 0; } .tie legend, .tie label { padding: 0; font: 600 1.35rem/1.2 var(--v-font-display); }
+.cols { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 14px 8px; margin-top: 16px; }
+.col { all: unset; box-sizing: border-box; cursor: pointer; display: grid; justify-items: center; gap: 6px; font-size: 1rem; }
+.col i { width: 44px; height: 52px; border-radius: 50% 50% 50% 50% / 46% 46% 54% 54%; background: radial-gradient(circle at 34% 28%, #fff 0 7%, transparent 9%) var(--c); transition: transform .2s; } .col:hover i { transform: translateY(-4px); }
+.col:focus-visible, .undo:focus-visible { outline: 3px solid var(--v-accent); outline-offset: 4px; }
+.num { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.num input { width: 84px; min-height: 48px; border: 2px solid var(--v-ink-soft); border-radius: 14px; background: transparent; color: inherit; font: 600 1.4rem/1 var(--v-font-display); text-align: center; }
+.undo { all: unset; cursor: pointer; justify-self: start; text-decoration: underline; text-underline-offset: 4px; padding: 4px 0; } .undo[disabled] { opacity: .5; cursor: default; }
+.tie output { display: block; padding: 16px 20px; border-radius: 20px 20px 4px 20px; background: var(--v-surface); color: var(--v-accent-ink); font-size: 1rem; line-height: 1.5; }
+
+.early { background: var(--v-accent); color: var(--v-accent-ink); display: grid; grid-template-columns: minmax(0, 1.55fr) minmax(0, 1fr); }
+.early > div { padding: clamp(60px, 7.5vw, 116px) clamp(28px, 6vw, 100px) clamp(60px, 7.5vw, 116px) var(--gut); display: grid; gap: 32px; align-content: center; }
+.early blockquote { font-size: 1.24rem; line-height: 1.55; max-width: 36em; } .early figcaption { margin-top: 8px; font-weight: 800; }
+.early > img { height: 100%; max-height: 900px; object-fit: cover; object-position: 50% 30%; } .early :focus-visible { outline-color: var(--v-accent-ink); }
+
+.cut { padding: clamp(64px, 8vw, 124px) var(--gut) clamp(48px, 6vw, 90px); }
+.cut .row { display: grid; grid-template-columns: 1fr 1.18fr 1fr; align-items: end; margin-top: 12px; }
+.cut figure { display: grid; } .cut figcaption { text-align: center; color: var(--v-ink-soft); margin-top: -6px; }
+
+.new { background: var(--v-surface); color: var(--v-accent-ink); padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 40px clamp(12px, 1.6vw, 24px); align-items: start; }
+.new .head { grid-column: 1 / -1; display: grid; grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr); gap: 14px 48px; align-items: end; }
+.new img { aspect-ratio: 3 / 4; object-fit: cover; border-radius: 999px 999px 18px 18px; } .new figure:nth-of-type(even) { margin-top: 56px; } .new figcaption { margin-top: 12px; text-align: center; }
+
+.says { padding: clamp(64px, 8vw, 120px) var(--gut); display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.7fr); gap: 36px clamp(28px, 6vw, 100px); }
+.says .head { display: grid; gap: 14px; align-content: start; } .says .head p, .says figcaption { color: var(--v-ink-soft); }
+.says .list { display: grid; gap: 38px; } .says blockquote { font-size: 1.24rem; } .says figcaption { margin-top: 8px; }
+
+.come { display: grid; grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr); background: #3b0f28; }
+.come > img { height: 100%; min-height: 600px; object-fit: cover; object-position: 50% 30%; }
+.come > div { padding: clamp(56px, 7vw, 104px) var(--gut) clamp(56px, 7vw, 104px) clamp(28px, 5vw, 84px); display: grid; gap: 28px; align-content: center; }
+.come dl { display: grid; gap: 14px; } .come dt { color: var(--v-ink-soft); } .come dd { font-size: 1.18rem; font-weight: 700; }
+footer { background: #3b0f28; padding: 24px var(--gut); display: flex; flex-wrap: wrap; justify-content: space-between; gap: 8px 32px; color: var(--v-ink-soft); }
+.dock { display: none; }
+
+@media (max-width: 1080px) and (min-width: 861px) { .hero { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); } .left { grid-column: 1 / -1; padding-bottom: 0; } }
+@media (max-width: 860px) {
+  .hero { grid-template-columns: minmax(0, 1fr); min-height: 0; } .left { padding: 20px 0 0; gap: 22px; } .left div { gap: 14px; }
+  .stage { margin: 14px 0 0; } .stage svg { max-height: 62svh; } .tie { padding: 26px 0 52px; } .cols { gap: 16px 8px; }
+  .early, .says, .come, .new .head { grid-template-columns: minmax(0, 1fr); }
+  .early > div { padding: 56px var(--gut) 44px; } .early > img { aspect-ratio: 1 / 1.1; height: auto; }
+  .cut .row { grid-template-columns: minmax(0, 1fr); gap: 34px; }
+  .new { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 28px 14px; } .new figure:nth-of-type(even) { margin-top: 34px; }
+  .come > img { min-height: 0; aspect-ratio: 1 / 1; } .come > div { padding: 48px var(--gut); }
+  footer { padding-bottom: 108px; }
+  .dock { position: fixed; z-index: 5; left: 0; right: 0; bottom: 0; display: grid; grid-template-columns: 1.6fr 1fr; gap: 8px; padding: 10px 12px calc(10px + env(safe-area-inset-bottom)); background: #3b0f28; } .dock .btn { padding: 10px 8px; min-height: 52px; }
+}
+@media (prefers-reduced-motion: reduce) { * { transition: none !important; animation: none !important; } html { scroll-behavior: auto; } }
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="left">
+    <a class="logo" href="#top">Флорелен</a>
+    <div><h1>Цветы и&nbsp;шары круглые сутки</h1><p>Павильон в Городке Б, улица 3-е Почтовое Отделение, 74, стр. 1. Есть доставка и самовывоз.</p></div>
+  </div>
+  <div class="stage"><svg viewBox="0 0 600 800" role="img" aria-label="Корзина белых роз, к ручке привязаны воздушные шары"><g data-strings fill="none" stroke="#fdeff3" stroke-width="1.6" stroke-opacity=".75"></g><image href="assets/korzina.webp" x="60" y="322" width="480" height="480"/><g data-balls></g></svg></div>
+  <div class="tie">
+    <fieldset><legend>Привяжите шары к корзине</legend><div class="cols" data-cols></div></fieldset>
+    <button class="undo" type="button" data-undo>Отвязать последний</button>
+    <div class="num"><label for="num">Шар-цифра, если нужен</label><input id="num" inputmode="numeric" maxlength="2" autocomplete="off" placeholder="5"></div>
+    <output data-out aria-live="polite"></output>
+    <a class="btn" data-ask href="https://wa.me/79268873353" target="_blank" rel="noopener">Отправить в WhatsApp</a>
+  </div>
+</header>
+
+<main>
+  <section class="early">
+    <div>
+      <h2>Выручают в семь утра и в субботу вечером</h2>
+      <figure><blockquote>«В 7-00 утра мне срочно понадобились шары ( не хватило времени заранее заказать ) , пока ребенок спит , хотела доставку . Елена очень отзывчивая девушка , быстро помогла определиться с выбором , все было сделано очень быстро , никаких проблем. Через 25 мин шары были доставлены , очень красивые !»</blockquote><figcaption>Елена С., 11 января</figcaption></figure>
+      <figure><blockquote>«Мне нужно было надуть шарик, который я заказала на маркеталейсе. Один магазин отказал в предоставлении такой услуги, два других в субботний вечер (в 18:00) уже были закрыты. Увидела на карте этот магазинчик по запросу „надуть шары“»</blockquote><figcaption>Алёна Майке, 11 октября 2025</figcaption></figure>
+    </div>
+    <img src="assets/serdca.webp" alt="Связка шаров-сердец: красные, розовый и белый, сверху шар «Люблю тебя»" loading="lazy" width="800" height="1222">
+  </section>
+
+  <section class="cut">
+    <h2>В коробке, в ящике, в бумаге</h2>
+    <div class="row">
+      <figure><img src="assets/mame.webp" alt="Коробка с фиолетовыми орхидеями, белыми розами и надписью «Любимой маме»" loading="lazy" width="860" height="860"><figcaption>Орхидея ванда и розы для мамы</figcaption></figure>
+      <figure><img src="assets/yashchik.webp" alt="Мятный деревянный ящик с жёлтыми розами и орхидеями" loading="lazy" width="860" height="860"><figcaption>Ящик с жёлтыми розами и орхидеями</figcaption></figure>
+      <figure><img src="assets/rozy.webp" alt="Букет белых и розовых кустовых роз в розовой бумаге" loading="lazy" width="860" height="860"><figcaption>Кустовые розы в бумаге</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="new">
+    <div class="head"><h2>Собрали этой осенью и&nbsp;зимой</h2><p>Понравилось что-то похожее – пришлите снимок экрана в WhatsApp, и вам подскажут, что можно собрать сейчас.</p></div>
+    <figure><img src="assets/novyi-god.webp" alt="Прозрачный, чёрный и белый шары с золотыми снежинками и надписью «С Новым годом»" loading="lazy" width="760" height="865"><figcaption>Шары к Новому году</figcaption></figure>
+    <figure><img src="assets/piony.webp" alt="Белая коробка с розовыми розами и фиолетовой орхидеей" loading="lazy" width="760" height="877"><figcaption>Пышные розы и ванда</figcaption></figure>
+    <figure><img src="assets/bordo.webp" alt="Бордовые и кремовые розы в белой коробке с красной лентой" loading="lazy" width="760" height="911"><figcaption>Бордовые и кремовые розы</figcaption></figure>
+    <figure><img src="assets/orhidei.webp" alt="Кремовые розы и розовые орхидеи в белой коробке" loading="lazy" width="760" height="1010"><figcaption>Кремовые розы и орхидеи</figcaption></figure>
+  </section>
+
+  <section class="says">
+    <div class="head"><h2>4,5 на Яндекс Картах</h2><p>71 оценка и 29 отзывов. <a href="https://yandex.ru/maps/org/florelen/162073013924/reviews/" target="_blank" rel="noopener">Читать все</a></p></div>
+    <div class="list">
+      <figure><blockquote>«Изумительная коробочка, по доступной цене и очень доброжелательной феей магазина)) Хочется возвращаться на каждый праздник!»</blockquote><figcaption>Polinylia, 19 августа</figcaption></figure>
+      <figure><blockquote>«Покупали цветы на 1 сентября в школу, очень понравился выбор готовых букетов, цветы свежие,букеты и корзиночки собраны со вкусом и на любой кошелёк.»</blockquote><figcaption>Елена Андреевна М., 14 сентября</figcaption></figure>
+      <figure><blockquote>«Продавец знает толк в цветах, посоветовала и собрала в кратчайшие сроки прекрасный букет.»</blockquote><figcaption>Кристина Любимова, 27 марта 2025</figcaption></figure>
+    </div>
+  </section>
+
+  <section class="come">
+    <img src="assets/pavilon.webp" alt="Павильон с красной вывеской «Цветы 24» и гирляндой зимним вечером" loading="lazy" width="1200" height="1108">
+    <div><h2>Ищите вывеску «Цветы&nbsp;24»</h2>
+      <dl><div><dt>Адрес</dt><dd>Люберцы, Городок Б, улица 3-е Почтовое Отделение, 74, стр. 1</dd></div><div><dt>Часы работы</dt><dd>Круглосуточно</dd></div><div><dt>Телефон и WhatsApp</dt><dd><a href="tel:+79268873353">+7 (926) 887-33-53</a></dd></div><div><dt>Ещё в павильоне</dt><dd>Надувают шары гелием, продают свечи, хлопушки, открытки, горшки и грунт. Можно с питомцем.</dd></div></dl>
+      <div class="acts"><a class="btn" data-wa href="https://wa.me/79268873353" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="https://t.me/+79268873353" target="_blank" rel="noopener">Telegram</a><a class="btn ghost" href="https://yandex.ru/maps/org/florelen/162073013924/" target="_blank" rel="noopener">Построить маршрут</a></div></div>
+  </section>
+</main>
+<footer><span>Флорелен, Люберцы</span><span>Цветы, шары, подарки</span></footer>
+<nav class="dock" aria-label="Быстрая связь"><a class="btn" data-wa href="https://wa.me/79268873353" target="_blank" rel="noopener">Написать в WhatsApp</a><a class="btn ghost" href="tel:+79268873353">Позвонить</a></nav>
+<script>
+(function () {
+  var wa = 'https://wa.me/79268873353?text=', $ = function (s) { return document.querySelector(s); }, NS = 'http://www.w3.org/2000/svg';
+  document.querySelectorAll('[data-wa]').forEach(function (a) { a.href = wa + encodeURIComponent('Здравствуйте! Хочу заказать цветы.'); });
+  var C = [['белый', '#f7f3f5'], ['розовый', '#ff9ec3'], ['красный', '#e0243f'], ['голубой', '#7cc4f5'], ['жёлтый', '#ffd24a'], ['мятный', '#8fe3b4']];
+  var P = [[300, 92], [186, 122], [414, 122], [244, 214], [358, 214], [96, 214], [504, 214]];
+  var on = [], id = 0, balls = $('[data-balls]'), str = $('[data-strings]'), undo = $('[data-undo]'), num = $('#num'), out = $('[data-out]'), ask = $('[data-ask]');
+  function el(n, a, p) { var e = document.createElementNS(NS, n); for (var k in a) e.setAttribute(k, a[k]); if (p) p.appendChild(e); return e; }
+  function free() { for (var i = 0; i < P.length; i++) if (!on.some(function (b) { return b.s === i; })) return i; return -1; }
+  function add(c) {
+    var s = free(); if (s < 0) return;
+    var x = P[s][0], y = P[s][1], g = el('g', { 'class': 'ball', transform: 'translate(' + x + ' ' + y + ')' }, balls), t = el('g', {}, g), n = ++id;
+    el('path', { d: 'M-7 72 L7 72 L0 60 Z', fill: C[c][1] }, t);
+    el('path', { d: 'M0 64 C-26 58 -55 24 -55 -8 A55 58 0 0 1 55 -8 C55 24 26 58 0 64 Z', fill: C[c][1] }, t);
+    el('path', { d: 'M0 64 C26 58 55 24 55 -8 C55 -24 49 -39 39 -49 C47 -6 28 40 0 64 Z', fill: '#2b0a1c', 'fill-opacity': .13 }, t);
+    el('ellipse', { cx: -22, cy: -32, rx: 9, ry: 15, transform: 'rotate(28 -22 -32)', fill: '#fff', 'fill-opacity': .75 }, t);
+    var l = el('path', { d: 'M' + x + ' ' + (y + 70) + ' Q' + (x + (300 - x) * .15) + ' ' + (y + 130 + Math.abs(300 - x) * .1) + ' 300 346' }, str);
+    on.push({ s: s, c: c, g: g, l: l, n: n }); g.addEventListener('click', function () { drop(n); }); upd();
+  }
+  function drop(n) { on = on.filter(function (b) { if (b.n !== n) return true; b.g.remove(); b.l.remove(); return false; }); upd(); }
+  function upd() {
+    var q = C.map(function (c, i) { var k = on.filter(function (b) { return b.c === i; }).length; return k ? c[0] + ' – ' + k : ''; }).filter(Boolean).join(', ');
+    var d = num.value.replace(/\D/g, '');
+    var t = 'Здравствуйте! Хочу цветы' + (q ? ' и шары: ' + q : '') + '.' + (d ? ' Нужен ещё шар-цифра ' + d + '.' : '') + ' Что есть сейчас и сколько это стоит?';
+    out.textContent = t; ask.href = wa + encodeURIComponent(t); undo.disabled = !on.length;
+    var full = free() < 0; document.querySelectorAll('.col').forEach(function (b) { b.setAttribute('aria-disabled', String(full)); b.style.opacity = full ? .5 : 1; });
+  }
+  C.forEach(function (c, i) { var b = document.createElement('button'); b.type = 'button'; b.className = 'col'; b.innerHTML = '<i style="--c:' + c[1] + '"></i>' + c[0][0].toUpperCase() + c[0].slice(1); b.setAttribute('aria-label', 'Привязать шар: ' + c[0]); b.addEventListener('click', function () { add(i); }); $('[data-cols]').appendChild(b); });
+  undo.addEventListener('click', function () { if (on.length) drop(on[on.length - 1].n); });
+  num.addEventListener('input', function () { num.value = num.value.replace(/\D/g, ''); upd(); });
+  add(1); add(5); add(0);
+})();
+</script>
+</body>
+</html>
